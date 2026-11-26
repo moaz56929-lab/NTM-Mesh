@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "node": {
+    "name": "cloud-test-01",
+    "provider": "kaggle",
+    "runtime": "ephemeral",
+    "internal_address": "10.77.0.21",
+    "peer_port": 7443,
+    "home": "~/.config/ntm/cloud-test-01",
+    "requested_domain": "cloud-test-01.server.ntm",
+    "aliases": ["api.cloud-test-01.server.ntm", "test.cloud-test-01.server.ntm"],
+    "tags": ["cloud", "test"]
+  },
+  "controller": {
+    "endpoint_env": "NTM_CONTROL_ENDPOINT"
+  },
+  "enrollment": {
+    "token_env": "NTM_ENROLLMENT_TOKEN",
+    "one_time": true
+  }
+}

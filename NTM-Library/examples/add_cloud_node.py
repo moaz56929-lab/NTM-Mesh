@@ -1,0 +1,1 @@
+import ntm_mesh\nntm_mesh.add_server("cloud_node.json")\n
